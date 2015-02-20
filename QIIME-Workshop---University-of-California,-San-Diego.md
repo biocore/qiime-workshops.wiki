@@ -12,7 +12,7 @@ TBD
 
 --------
 
-#####First Day - Introduction and Basic Usage (1)
+#####First Day - Introduction and Basic Usage
 
 Schedule TBD
 
