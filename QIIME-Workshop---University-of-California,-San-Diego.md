@@ -8,7 +8,7 @@ Instructors:
 TBD
 
 Location:
-TBD
+UCSD - Medical Education and Telemedicine Building (MedEd 143) - Learning Center.
 
 --------
 
