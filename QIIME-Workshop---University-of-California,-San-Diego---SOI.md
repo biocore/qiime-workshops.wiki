@@ -53,5 +53,5 @@ Find your name in the list below and click the link. If you don't see your name 
 - podell
 
 *[Notebook for](https://ec2-54-92-129-244.compute-1.amazonaws.com:8888/tree)*:
-sara
-#OTHERS
+- sara
+- everyone else!
