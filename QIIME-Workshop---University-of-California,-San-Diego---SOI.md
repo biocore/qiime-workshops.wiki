@@ -29,29 +29,3 @@ What is your research on, and why are you using QIIME?
 
 ##Installation Help & Feedback (4:00 - 5:00) - Luke
 - Installation hiccups
-
-
-----------
-
-##Connecting to the AMI
-
-Find your name in the list below and click the link. If you don't see your name open the last link and open the notebook named make-a-copy, then go to File > Make a Copy  and rename the notebook by double-clicking the name on the top (where it now reads make-a-copy-CopyXX).
-
-*[Notebook for](https://ec2-107-20-96-189.compute-1.amazonaws.com:8888/tree)*:
-- beverly 
-- eric
-- jenan
-
-*[Notebook for](https://ec2-54-80-16-179.compute-1.amazonaws.com:8888/tree)*:
-- jessica
-- kelley
-- lihini
-
-*[Notebook for](https://ec2-54-162-118-210.compute-1.amazonaws.com:8888/tree)*:
-- paul
-- nastasia
-- podell
-
-*[Notebook for](https://ec2-54-92-129-244.compute-1.amazonaws.com:8888/tree)*:
-- sara
-- everyone else!
